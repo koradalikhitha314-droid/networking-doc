@@ -1,4 +1,4 @@
-# Day 3 - TCP/IP Model and Encapsulation
+# Day 3 - TCP/IP Model and Encapsulation and Decapsulation
 
 ## Protocols
 
@@ -36,6 +36,9 @@ To ask my question to another device which language(protocol) should I use??
 The Application layer deals with the type of communication or application protocol being used.
 
 example:http,ftp,smp,etc..
+
+# NOTE:
+   This layer 5 works for user interface requests like http,smtp,...but when it comes to stp protocol then this layer is skipped ,because os directly communicate with other.
 
 ## Transport Layer(layer 4)
 
