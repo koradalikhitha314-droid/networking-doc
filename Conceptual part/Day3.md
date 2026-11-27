@@ -46,6 +46,14 @@ The Transport layer deals with which application or service should receive the d
    HTTP  -> Port 80
    HTTPS -> Port 443
    FTP   -> Port 21
+Not just finding the port but also it handles some tasks.
+Ensures reliable and efficient delivery of data between devices, managing segmentation, ordering, and retransmission as needed.
+
+    Breaks large messages into packets and reassembles them at the destination.
+    TCP checks for errors, resends lost data, and ensures correct order.
+    UDP provides low-latency, connectionless delivery without error checking.
+    Prevents the receiver from being overwhelmed by regulating data flow.
+    Uses port numbers to allow multiple applications to share the network simultaneously.
 
 So, after identifying the type of communication, the port number helps identify the particular service or application.
 
@@ -59,7 +67,7 @@ It uses IP addresses to identify the source and destination.
 
 The destination IP helps routers determine where to forward the packet.
 
-## Network Layer(layer 2)
+## Network Access Layer(layer 2)
 
 To transfer data from one device to another, there may be multiple devices between the source and destination.
 
